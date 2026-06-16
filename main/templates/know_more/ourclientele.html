@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Clientele - SP Foundries</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#f8fafc;
+  margin:0;
+}
+
+/* ================= HEADER ================= */
+.page-header{
+  background:#ffe5cc;
+  padding:60px 20px;
+  text-align:center;
+  border-bottom:3px solid #f59e0b;
+}
+
+.page-header h1{
+  font-size:42px;
+  font-weight:800;
+  color:#166534;
+}
+
+.breadcrumb-text{
+  color:#166534;
+  margin-top:8px;
+  font-weight:500;
+}
+
+/* ================= SECTION ================= */
+.client-section{
+  padding:70px 20px;
+}
+
+/* ================= CONTENT BOX ================= */
+.client-box{
+  background:white;
+  padding:35px;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  border-left:6px solid #f59e0b;
+}
+
+/* PARAGRAPH */
+.client-box p{
+  color:#333;
+  line-height:1.9;
+  text-align:justify;
+  margin-bottom:18px;
+}
+
+/* ================= HEADING ================= */
+.client-box h3{
+  color:#166534;
+  font-weight:800;
+  margin-top:25px;
+  margin-bottom:15px;
+}
+
+/* SMALL ACCENT LINE */
+.line{
+  width:80px;
+  height:3px;
+  background:#f59e0b;
+  border:none;
+  margin:10px 0 20px;
+}
+
+/* ================= CLIENT LIST ================= */
+.client-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+  gap:15px;
+  margin-top:20px;
+}
+
+.client-item{
+  background:#f9fafb;
+  padding:16px 18px;
+  border-radius:12px;
+  border-left:4px solid #166534;
+  font-weight:500;
+  color:#333;
+  transition:0.3s ease;
+}
+
+.client-item:hover{
+  transform:translateY(-3px);
+  background:#fff7ed;
+}
+
+</style>
+
+</head>
+
+<body>
+{% include 'includes/header.html' %}
+<!-- ================= HEADER ================= -->
+<div class="page-header">
+  <h1>Our Clientele</h1>
+  <div class="breadcrumb-text">Home / Our Clientele</div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<section class="client-section">
+
+  <div class="container">
+
+    <div class="client-box">
+
+      <h3>Trusted By Leading Businesses</h3>
+      <hr class="line">
+
+      <p>
+        At <b>S. P. Foundries</b>, customer satisfaction and client loyalty have always been our top priorities. Since 1956, we have continuously worked towards understanding customer requirements through feedback, questionnaires, surveys, and direct communication.
+      </p>
+
+      <p>
+        These practices have enabled us to retain a strong client base and consistently attract new customers from different parts of the country. We strongly believe that customer retention not only increases business growth but also creates opportunities for long-term partnerships and referrals.
+      </p>
+
+      <p>
+        By delivering high-quality oil expellers and machinery along with reliable service support, we have earned the trust and confidence of numerous reputed organizations and businesses.
+      </p>
+
+      <h3>Some Of Our Esteemed Clients</h3>
+      <hr class="line">
+
+      <div class="client-list">
+
+        <div class="client-item">Amman Oil Mills, Vellakoil</div>
+
+        <div class="client-item">Anikatt Traders & Exporters</div>
+
+        <div class="client-item">Chalil Traders</div>
+
+        <div class="client-item">Chanda Oil Expeller, Alleppey</div>
+
+        <div class="client-item">Indo Prosoya Foods (P) Ltd., Unnao</div>
+
+        <div class="client-item">Karalam Service Coop. Bank, Trichur</div>
+
+        <div class="client-item">KK Oil Mills, Kozhikode</div>
+
+        <div class="client-item">Ramanand Oil Mills, Kannur</div>
+
+        <div class="client-item">Rewathy Oil Mills, Trichur</div>
+
+        <div class="client-item">Sethia Oil Mills, Sitapur</div>
+
+        <div class="client-item">Shree Akshaya Traders, Kangayam</div>
+
+        <div class="client-item">Shree Bajrang Industries, Tinsukhia</div>
+
+        <div class="client-item">Sterling Coconut Oil & Cakes, Trichur</div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+{% include 'includes/footer.html' %}
+
+</body>
+</html>

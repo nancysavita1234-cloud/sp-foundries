@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SP Foundries Blog</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* LIGHT ORANGE BACKGROUND */
+body{
+    background:#fffaf3;
+    color:#333;
+    line-height:1.7;
+}
+
+/* HEADER */
+header{
+    background:#1b5e20;
+    color:#fff;
+    padding:15px 20px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+/* CONTAINER */
+.container{
+    width:92%;
+    max-width:1150px;
+    margin:auto;
+    padding:30px 0;
+}
+
+/* BLOG CARD */
+.post{
+    display:flex;
+    gap:25px;
+    background:#fff1e0;
+    padding:25px;
+    border-radius:16px;
+    box-shadow:0 8px 22px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.post:hover{
+    transform:translateY(-5px);
+}
+
+/* IMAGE */
+.post img{
+    width:420px;
+    height:100%;
+    max-height:520px;
+    border-radius:14px;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.post img:hover{
+    transform:scale(1.03);
+}
+
+/* CONTENT */
+.content{
+    flex:1;
+}
+
+/* TEXT */
+p{
+    margin-bottom:10px;
+}
+
+/* HEADINGS */
+h2{
+    color:#1b5e20;
+    font-size:26px;
+    margin-bottom:10px;
+}
+
+h3{
+    color:#1b5e20;
+    font-size:20px;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+h4{
+    color:#1b5e20;
+    font-size:17px;
+    margin-top:12px;
+    margin-bottom:6px;
+}
+
+/* LIST */
+ul{
+    margin-left:20px;
+}
+
+ul li{
+    margin-bottom:6px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .post{
+        flex-direction:column;
+    }
+
+    .post img{
+        width:100%;
+        max-height:300px;
+    }
+
+    h2{
+        font-size:22px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+{% include 'includes/header.html' %}
+
+<div class="container">
+
+<div class="post">
+
+<!-- IMAGE -->
+<img src="https://6boltoilexpeller.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-26-at-14.07.45-1-712x1024.jpeg" alt="SP Foundries Machine">
+
+<!-- CONTENT -->
+<div class="content">
+
+<p>Home > Blog > SP Foundries – The Best Oil Expeller Manufacturing Company in Kanpur</p>
+
+<h2>SP Foundries – The Best Oil Expeller Manufacturing Company in Kanpur</h2>
+
+<p>26/May/2025 | 22 Messages</p>
+
+<p>
+When it comes to quality, durability, and innovation in oil extraction technology, SP Foundries proudly stands out as the Best Oil Expeller manufacturing company in Kanpur. With decades of experience and a strong commitment to excellence, we specialize in manufacturing high-performance oil expellers that meet the evolving needs of the edible oil industry.
+</p>
+
+<h3>Leading the Industry with Innovation and Quality</h3>
+
+<p>
+Located in the industrial heart of Uttar Pradesh, SP Foundries is renowned for producing reliable, efficient, and cost-effective oil expeller machines that serve small-scale units, medium businesses, and large oil mill plants across India and beyond.
+</p>
+
+<h3>Why SP Foundries Is the Best Oil Expeller Manufacturing Company in Kanpur</h3>
+
+<p>We have earned our reputation through:</p>
+
+<h4>Precision Engineering</h4>
+<p>Each machine is built with accuracy to ensure maximum oil yield and efficiency.</p>
+
+<h4>Durable Construction</h4>
+<p>High-grade materials ensure long-lasting performance and strength.</p>
+
+<h4>Customized Solutions</h4>
+<p>Machines are tailored as per client requirements and capacity.</p>
+
+<h4>In-House Manufacturing</h4>
+<p>Full control over production ensures quality at every stage.</p>
+
+<h4>After-Sales Support</h4>
+<p>Installation, maintenance and service support provided.</p>
+
+<h3>Our Product Range Includes</h3>
+
+<ul>
+<li>Cold Press Oil Expeller Machines</li>
+<li>Mini and Industrial Oil Expellers</li>
+<li>Automatic & Semi-Automatic Units</li>
+<li>Screw Press Oil Machines</li>
+<li>Seed Cleaning Equipment</li>
+</ul>
+
+<h3>Serving Clients Across India and Abroad</h3>
+
+<p>
+From startups to large oil mills, SP Foundries supplies machines across India and international markets.
+</p>
+
+<h2>Conclusion</h2>
+
+<p>
+If you’re searching for the Best Oil Expeller manufacturing company in Kanpur, SP Foundries is your trusted partner for reliable machinery and expert solutions.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+{% include 'includes/footer.html' %}
+
+
+
+</body>
+</html>

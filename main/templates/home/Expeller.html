@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expeller</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#fff8f0;
+  margin:0;
+}
+
+/* breadcrumb */
+.breadcrumb-box{
+  background:#ffe5cc;
+  padding:12px 20px;
+  font-size:14px;
+}
+
+.breadcrumb-box a{
+  text-decoration:none;
+  color:#166534;
+  font-weight:600;
+}
+
+/* title */
+.page-title{
+  font-size:36px;
+  font-weight:800;
+  color:#166534;
+}
+
+/* box */
+.box{
+  background:#fff3e6;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* image */
+.img-box img{
+  width:100%;
+  border-radius:15px;
+  transition:0.4s;
+}
+
+.img-box img:hover{
+  transform:scale(1.05);
+}
+
+/* list */
+ul{
+  list-style:none;
+  padding-left:0;
+}
+
+ul li{
+  margin-bottom:10px;
+  padding-left:25px;
+  position:relative;
+}
+
+ul li::before{
+  content:"👉";
+  position:absolute;
+  left:0;
+}
+
+/* table */
+table{
+  width:100%;
+  border-collapse:collapse;
+  background:#fff;
+  border-radius:10px;
+  overflow:hidden;
+  margin-top:10px;
+}
+
+th{
+  background:#166534;
+  color:#fff;
+  padding:10px;
+  font-size:14px;
+}
+
+td{
+  padding:10px;
+  border-bottom:1px solid #eee;
+  font-size:14px;
+}
+
+.section-title{
+  font-weight:700;
+  margin-top:15px;
+  color:#166534;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+{% include 'includes/header.html' %}
+
+<div class="breadcrumb-box">
+  <a href="../home.html">Home</a> > Our Products > Expeller
+</div>
+
+<div class="container mt-4">
+  <h1 class="page-title">Expeller</h1>
+</div>
+
+<div class="container mt-3">
+
+<div class="box">
+
+<div class="row g-4">
+
+<div class="col-lg-5">
+  <div class="img-box">
+    <img src="https://6boltoilexpeller.com/wp-content/uploads/2018/10/Expeller-img.jpg">
+  </div>
+</div>
+
+<div class="col-lg-7">
+
+<p><b>Product Code :</b> SPF 53</p>
+<p><b>Brand Name :</b> SPFOUNDRIES</p>
+
+<hr>
+
+<h5 class="section-title">Expeller Features</h5>
+<ul>
+<li>Strong and Sturdy</li>
+<li>Standard and popular</li>
+<li>Silent and productive</li>
+<li>Different capacity</li>
+<li>Genuine spares</li>
+<li>Precise tolerance</li>
+</ul>
+
+<h5 class="section-title">Special Features</h5>
+<ul>
+<li>Main shaft and gear assembly are independent</li>
+<li>Tapered sleeve ensures perfect pulley fitting</li>
+<li>No misalignment for longer belt life</li>
+</ul>
+
+<h5 class="section-title">General Design</h5>
+<ul>
+<li>Double reduction direct motor drive</li>
+<li>Oil immersed gearbox with helical gears</li>
+<li>Bearings on each gear for long life</li>
+<li>No vibration in machine</li>
+</ul>
+
+<h5 class="section-title">Performance</h5>
+<ul>
+<li>Low maintenance</li>
+<li>Low power consumption</li>
+<li>High oil production</li>
+<li>Long bearing life</li>
+</ul>
+
+<h5 class="section-title">Specifications</h5>
+
+<table>
+<tr>
+<th>Type</th>
+<th>Chamber Length</th>
+<th>Bore</th>
+<th>Capacity</th>
+<th>Double Pass</th>
+<th>H.P</th>
+</tr>
+
+<tr>
+<td>Super Standard</td>
+<td>33.5 - 48.5</td>
+<td>6 - 8</td>
+<td>8 - 35</td>
+<td>7 - 15</td>
+<td>25 - 50</td>
+</tr>
+
+<tr>
+<td>Super Standard</td>
+<td>33.5 - 48.5</td>
+<td>6.5 - 8.5</td>
+<td>10 - 20</td>
+<td>8.5</td>
+<td>25 - 30</td>
+</tr>
+
+<tr>
+<td>Super Standard</td>
+<td>33.5 - 48.5</td>
+<td>7 - 8</td>
+<td>12 - 25</td>
+<td>10</td>
+<td>30 - 40</td>
+</tr>
+
+<tr>
+<td>Super Standard</td>
+<td>33.5 - 48.5</td>
+<td>8</td>
+<td>18 - 35</td>
+<td>40 - 50</td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+{% include 'includes/footer.html' %}
+
+
+
+</body>
+</html>

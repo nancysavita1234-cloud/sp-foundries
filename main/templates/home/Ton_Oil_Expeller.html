@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1 Ton Oil Expeller</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+  font-family:'Poppins',sans-serif;
+  margin:0;
+  background:#fff8f0;
+}
+
+.breadcrumb-box{
+  background:#ffe5cc;
+  padding:12px 20px;
+  font-size:14px;
+}
+
+.breadcrumb-box a{
+  color:#166534;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.product-section{
+  padding:60px 20px;
+}
+
+.img-box{
+  overflow:hidden;
+  border-radius:15px;
+}
+
+.img-box img{
+  width:100%;
+  transition:0.5s;
+}
+
+.img-box:hover img{
+  transform:scale(1.1);
+}
+
+.details{
+  background:#fff3e6;
+  padding:25px;
+  border-radius:15px;
+}
+
+.product-title{
+  font-size:32px;
+  font-weight:800;
+  color:#166534;
+}
+
+.features li{
+  margin-bottom:10px;
+  padding-left:20px;
+  position:relative;
+}
+
+.features li::before{
+  content:"✔";
+  position:absolute;
+  left:0;
+  color:#166534;
+}
+
+.btn-main{
+  display:inline-block;
+  margin-top:15px;
+  padding:12px 30px;
+  border-radius:30px;
+  background:#166534;
+  color:#fff;
+  text-decoration:none;
+}
+
+.btn-main:hover{
+  background:#0f3d1f;
+}
+</style>
+
+</head>
+
+<body>
+
+{% include 'includes/header.html' %}
+
+<div class="breadcrumb-box">
+  <a href="../home.html">Home</a> > 1 Ton Oil Expeller
+</div>
+
+<section class="product-section">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+
+      <div class="col-lg-6">
+        <div class="img-box">
+          <img src="https://6boltoilexpeller.com/wp-content/uploads/2018/11/thumbnail_1-ton-2018_07_05-11_06_11-UTC-2-350x250.jpg">
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="details">
+
+          <h1 class="product-title">1 Ton Oil Expeller</h1>
+
+          <ul class="features">
+            <li>High efficiency</li>
+            <li>Low power consumption</li>
+            <li>Heavy duty design</li>
+            <li>Easy maintenance</li>
+          </ul>
+
+          <a href="../contact.html" class="btn-main">Send Enquiry</a>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% include 'includes/footer.html' %}
+
+
+
+</body>
+</html>

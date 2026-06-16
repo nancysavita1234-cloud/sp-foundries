@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SP Foundries</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:#f5f9ff;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+  position:relative;
+  height:75vh;
+  overflow:hidden;
+  margin-top:10px;
+}
+
+.hero img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  filter:blur(3px) brightness(0.75);
+  transition:1s ease;
+}
+
+.hero:hover img{
+  transform:scale(1.08);
+}
+
+/* ================= HERO TEXT ================= */
+
+.hero-text{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  text-align:center;
+  color:white;
+}
+
+.hero-text h1{
+  font-size:52px;
+  font-weight:800;
+  opacity:0;
+  transform:translateX(-60px);
+  animation:slideIn 1s ease forwards;
+}
+
+.hero-text p{
+  font-size:18px;
+  opacity:0;
+  transform:translateX(40px);
+  animation:slideInRight 1.2s ease forwards;
+}
+
+.hero-text p:nth-of-type(1){ animation-delay:0.3s; }
+.hero-text p:nth-of-type(2){ animation-delay:0.5s; }
+
+/* ================= ANIMATION ================= */
+
+@keyframes slideIn{
+  to{ opacity:1; transform:translateX(0); }
+}
+
+@keyframes slideInRight{
+  to{ opacity:1; transform:translateX(0); }
+}
+
+/* ================= BUTTONS ================= */
+
+.btn-main{
+  margin:10px 6px;
+  padding:14px 45px;
+  border:none;
+  border-radius:40px;
+  background:#B0e0e6;
+  color:#0ea5e9;
+  font-weight:600;
+  transition:0.3s;
+  box-shadow:0 6px 15px rgba(14,165,233,0.15);
+}
+
+.btn-main:hover{
+  background:#0ea5e9;
+  color:white;
+  transform:translateY(-3px) scale(1.05);
+}
+
+.btn-contact{
+  background:#B0e0e6;
+  border:1px solid #0ea5e9;
+}
+
+/* ================= QUERY BUTTON ================= */
+
+.query-btn{
+  margin-top:20px;
+  padding:14px 45px;
+  border:none;
+  border-radius:40px;
+  background:#B0e0e6;
+  color:#0ea5e9;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.query-btn:hover{
+  background:#0ea5e9;
+  color:white;
+  transform:scale(1.05);
+}
+
+/* ================= POPUP ================= */
+
+.query-popup{
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.5);
+  justify-content:center;
+  align-items:center;
+  z-index:999;
+}
+
+.query-box{
+  background:white;
+  width:360px;
+  padding:25px;
+  border-radius:15px;
+  animation:pop 0.4s ease;
+}
+
+@keyframes pop{
+  from{ transform:scale(0.8); opacity:0; }
+  to{ transform:scale(1); opacity:1; }
+}
+
+.query-box input,
+.query-box textarea{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  border:1px solid #ddd;
+  border-radius:10px;
+}
+
+.query-box input:focus,
+.query-box textarea:focus{
+  border-color:#0ea5e9;
+}
+
+.query-box button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#0ea5e9;
+  color:white;
+  transition:0.3s;
+}
+
+.query-box button:hover{
+  background:#0284c7;
+  transform:scale(1.03);
+}
+
+/* ================= ABOUT US ================= */
+
+.about{
+  padding:60px 20px 80px;
+  background:#fafafa;
+}
+
+.about-title{
+  font-size:36px;
+  font-weight:800;
+  color:#166534;
+  letter-spacing:2px;
+}
+
+.about-line{
+  width:120px;
+  margin:15px auto;
+  border:0;
+  height:2px;
+  background:#cbd5e1;
+}
+
+.about-subtitle{
+  font-size:18px;
+  color:#444;
+}
+
+.about-text p{
+  color:#222;
+  line-height:1.9;
+  text-align:justify;
+}
+
+.product-title{
+  color:#166534;
+  font-weight:800;
+  margin-top:25px;
+}
+
+.sub-heading{ color:#000; font-weight:700; }
+
+.about-text ul{ padding-left:20px; }
+
+.about-text li{ color:#000; margin-bottom:8px; }
+
+/* ================= IMAGE ================= */
+
+.img-box{
+  overflow:hidden;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.img-box img{
+  width:100%;
+  transition:0.5s ease;
+}
+
+.img-box:hover img{
+  transform:scale(1.12);
+}
+
+/* ================= FEATURES ================= */
+
+.features-section{
+  padding:80px 20px;
+  background:#fff7ed;
+}
+
+.features-title{
+  font-size:38px;
+  font-weight:800;
+  color:#166534;
+}
+
+.features-line{
+  width:120px;
+  height:2px;
+  margin:15px auto;
+  background:#fdba74;
+}
+
+/* feature boxes same */
+.feature-box{
+  background:#ffffffcc;
+  padding:35px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:0.4s ease;
+}
+
+.feature-box:hover{
+  transform:translateY(-8px);
+}
+
+/* ================= PRODUCTS ================= */
+
+.products-section{
+  padding:80px 20px;
+  background:#f8fafc;
+}
+
+.products-title{
+  font-size:40px;
+  font-weight:800;
+  color:#166534;
+}
+
+.products-line{
+  width:120px;
+  height:2px;
+  background:#cbd5e1;
+  margin:15px auto;
+}
+
+.product-card{
+  background:#fff3e6;
+  border-radius:18px;
+  overflow:hidden;
+  text-align:center;
+  padding-bottom:20px;
+  transition:0.4s ease;
+}
+
+.product-card:hover{
+  transform:translateY(-10px);
+}
+
+/* ================= ABOUT US ================= */
+
+.about{
+  padding:60px 20px 80px;
+  background:#fafafa;
+}
+
+.about-title{
+  font-size:36px;
+  font-weight:800;
+  color:#166534;
+  letter-spacing:2px;
+}
+
+.about-line{
+  width:120px;
+  margin:15px auto;
+  border:0;
+  height:2px;
+  background:#cbd5e1;
+}
+
+.about-subtitle{
+  font-size:18px;
+  color:#444;
+}
+
+.about-text p{
+  color:#222;
+  line-height:1.9;
+  text-align:justify;
+}
+
+.product-title{
+  color:#166534;
+  font-weight:800;
+  margin-top:25px;
+}
+
+.sub-heading{
+  color:#000;
+  font-weight:700;
+}
+
+.about-text ul{
+  padding-left:20px;
+}
+
+.about-text li{
+  color:#000;
+  margin-bottom:8px;
+}
+
+.about-img img{
+  width:100%;
+  height:900px;   
+  object-fit:cover;
+  display:block;
+}
+/* ================= IMAGE ================= */
+
+.img-box{
+  overflow:hidden;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+  height:250px;
+}
+
+.img-box img{
+  width:100%;
+  height:900px; 
+  
+  transition:0.5s ease;
+}
+
+.img-box:hover img{
+  transform:scale(1.12);
+}
+
+/* ================= FEATURES SECTION ================= */
+
+.features-section{
+  padding:80px 20px;
+  background:#fff7ed;
+}
+
+.features-title{
+  font-size:38px;
+  font-weight:800;
+  color:#166534;
+  letter-spacing:1px;
+}
+
+.features-line{
+  width:120px;
+  height:2px;
+  border:0;
+  margin:15px auto;
+  background:#fdba74;
+}
+
+/* BOX DESIGN */
+
+.feature-box{
+  background:#ffffffcc;
+  padding:35px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  height:100%;
+  transition:0.4s ease;
+  border:1px solid #fed7aa;
+}
+
+.feature-box:hover{
+  transform:translateY(-8px);
+  box-shadow:0 15px 35px rgba(0,0,0,0.12);
+}
+
+.box-heading{
+  font-size:28px;
+  font-weight:700;
+  color:#166534;
+  margin-bottom:25px;
+}
+
+.feature-box ul{
+  padding-left:20px;
+}
+
+.feature-box li{
+  margin-bottom:14px;
+  color:#444;
+  line-height:1.8;
+}
+.feature-box ul{
+  list-style:none;
+  padding-left:0;
+}
+
+.feature-box li{
+  position:relative;
+  padding-left:32px;
+  margin-bottom:14px;
+  color:#444;
+  line-height:1.8;
+}
+
+.feature-box li::before{
+  content:"✔";
+  position:absolute;
+  left:0;
+  top:0;
+  color:#166534;
+  font-weight:bold;
+  font-size:18px;
+}
+/* SECTION BACKGROUND (LIGHT WHITE) */
+.products-section{
+  padding:80px 20px;
+  background:#f8fafc;
+}
+
+/* HEADING */
+.products-title{
+  font-size:40px;
+  font-weight:800;
+  color:#166534;
+}
+
+.products-line{
+  width:120px;
+  height:2px;
+  background:#cbd5e1;
+  border:0;
+  margin:15px auto;
+}
+
+.products-subtitle{
+  color:#666;
+}
+
+/* CARD */
+.product-card{
+  background:#fff3e6; /* light orange inside card */
+  border-radius:18px;
+  overflow:hidden;
+  text-align:center;
+  padding-bottom:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:0.4s ease;
+}
+
+.product-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.img-box{
+  overflow:hidden;
+}
+
+.img-box img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  transition:0.5s ease;
+}
+
+.product-card:hover img{
+  transform:scale(1.15);
+}
+
+/* TITLE */
+.product-card h3{
+  margin-top:15px;
+  font-size:20px;
+  font-weight:700;
+  color:#166534;
+}
+
+/* BUTTON */
+.view-btn{
+  margin-top:12px;
+  padding:10px 28px;
+  border:none;
+  border-radius:30px;
+  background:#166534;
+  color:white;
+  font-weight:600;
+  transition:0.3s;
+  cursor:pointer;
+}
+
+/* HOVER */
+.view-btn:hover{
+  background:#0f3d1f;
+  transform:scale(1.05);
+}
+
+/* CLICK */
+.view-btn:active{
+  transform:scale(0.95);
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .img-box img{
+    height:200px;
+  }
+}
+
+
+/* CALL BOX */
+.call-box {
+  background-color:#ffe5cc;
+  color:#000;
+  padding:12px;
+  text-align:center;
+  font-size:18px;
+  font-weight:500;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= HEADER LOAD ================= -->
+{% include 'includes/header.html' %}
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+
+<img src="https://6boltoilexpeller.com/wp-content/uploads/2018/10/banner-1.jpg">
+
+<div class="hero-text">
+
+<h1>Welcome SP Foundries!</h1>
+
+<p>One Of The Best Oil Expellers Manufacturing Company</p>
+<p>Quality • Trust • Innovation</p>
+
+<button class="btn-main" onclick="goProducts()">Explore Products</button>
+
+<button class="btn-main btn-contact" onclick="goContact()">Contact Us</button>
+
+<br>
+
+<button class="query-btn" onclick="openQuery()">Get a Query</button>
+
+</div>
+
+</section>
+
+<!-- ================= POPUP ================= -->
+<div class="query-popup" id="queryPopup">
+
+<div class="query-box">
+
+<h4>Get a Query</h4>
+
+<input type="text" placeholder="Name">
+<input type="number" placeholder="Phone">
+<input type="email" placeholder="Email">
+<textarea rows="3" placeholder="Message"></textarea>
+
+<button onclick="submitQuery()">Submit</button>
+<p id="formMsg" style="color:green;font-weight:600;margin-top:10px;"></p>
+</div>
+
+</div>
+<!-- ================= ABOUT US ================= -->
+
+<section class="about" id="about">
+
+<div class="container text-center mb-5">
+
+<h2 class="about-title">
+ABOUT US
+</h2>
+
+<hr class="about-line">
+
+<p class="about-subtitle">
+One of the Best Oil Expellers Manufacturing Company – Kanpur, India
+</p>
+
+</div>
+
+<div class="container">
+
+<div class="row align-items-center g-5">
+
+<!-- LEFT CONTENT -->
+
+<div class="col-lg-6">
+
+<div class="about-text">
+
+<p>
+Empowered with its expertise knowledge of more than five decades coupled with a sound infrastructural base, we, S P Foundries, introduce ourselves as a noted engineering concern offering a gamut of innovative engineering products.
+</p>
+
+<p>
+We are a leading Indian manufacturer and supplier engaged in the fabrication of world class Expeller, oil expellers, screw press, filter press, seed cleaner, elevator, conveyor, copra cutter, Expellers, Oil Expeller, Oil Machine, 6 Bolt Oil Expeller, 9 Bolt Oil Expeller, Mustard Oil Expeller, 12 Bolt Oil Expeller, Copra oil expeller, Coconut Oil Expeller, Double chamber oil expeller, Oil Maker, Automatic Oil Expeller, Oil Expellers, Screw Press Manufacturer, Filter press manufacturer, Seed cleaner manufacturer, Elevator manufacturer, Conveyor manufacturer, Copra cutter manufacturer, Oil machine manufacturer, Oil maker manufacturer, Oil mill machine manufacturer, Mustard oil expeller manufacturer, Copra oil expeller manufacturer, Coconut oil machine manufacturer, Mustard oil machine manufacturer, 6 bolt oil expeller manufacturer, 9 bolt oil expeller manufacturer, 12 bolt oil expeller manufacturer, 4bolt oil expeller manufacturer, table oil expeller manufacturer, 32 patti oil expeller manufacturer, Coconut oil expeller manufacturer, Oil expeller manufacturer, Oil mill manufacturer, Oil mill machinery manufacturer, Oil Press Machine, Expeller Pressed, Expeller, Expeller Pressed Canola Oil, Expeller Machine, Expeller Pressed Oil, Coconut Oil Extraction Machine, Oil Press Machine for home, Oil Expeller Machine, Expeller Pressed Coconut Oil, Cold Oil Press Machine,  Etc.</p>
+
+<p>
+Our company adheres to a strict quality management programme that facilitates smooth and error free production from every level. We are committed to deliver the best, thus leaving no space for quality degradation. Our products such as Oil Expellers show a mix of superior quality, proven design, robust construction and low-cost operation.
+</p>
+
+<h2 class="product-title">
+Our Core Product Range:
+</h2>
+
+<h3 class="sub-heading">
+Oil Expeller
+</h3>
+
+<ul>
+<li>Baby Oil Expeller</li>
+<li>Table Oil Expeller</li>
+<li>Zumbo Oil Expeller</li>
+<li>Giant Oil Expeller</li>
+<li>Super Young Oil Expeller</li>
+<li>Yamuna / Ganga Oil Expeller</li>
+<li>Super Standard Oil Expeller</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- RIGHT IMAGE -->
+
+<div class="col-lg-6">
+
+<div class=" about-img">
+
+<img src="https://6boltoilexpeller.com/wp-content/uploads/2018/10/Expeller-img.jpg"
+class="img-fluid w-100">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= FEATURES SECTION ================= -->
+
+<section class="features-section">
+
+  <div class="container">
+
+    <!-- HEADING -->
+    <div class="text-center mb-5">
+
+      <h2 class="features-title">
+        Attractive Features of SPF’s Oil Expellers
+      </h2>
+
+      <hr class="features-line">
+
+    </div>
+
+    <div class="row g-4">
+
+      <!-- BOX 1 -->
+      <div class="col-lg-6">
+
+        <div class="feature-box">
+
+          <h3 class="box-heading">
+            Product Features
+          </h3>
+
+          <ul>
+
+            <li>
+              Available in long heating kettle, round heating kettle & round feed box.
+            </li>
+
+            <li>
+              Optional chamber for water cooling is provided on request.
+            </li>
+
+            <li>
+              Cone body and gear body mounted on two-storied MS Channel bed.
+            </li>
+
+            <li>
+              Complete alignment and stability reduces frictional load.
+            </li>
+
+            <li>
+              Saves electricity up to 4-5 KW/hour.
+            </li>
+
+            <li>
+              Oil immersed Helical gear box for smooth running.
+            </li>
+
+            <li>
+              Heat-treated alloy steel chamber parts for longer life.
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+      <!-- BOX 2 -->
+      <div class="col-lg-6">
+
+        <div class="feature-box">
+
+          <h3 class="box-heading">
+            Key Advantages
+          </h3>
+
+          <ul>
+
+            <li>Available in different capacities & configurations</li>
+
+            <li>Strong, sturdy & compact design</li>
+
+            <li>Next generation oil expellers</li>
+
+            <li>Higher oil production with low noise</li>
+
+            <li>World class power saving technology</li>
+
+            <li>Long bearing life & low maintenance</li>
+
+            <li>Easy to operate and safe</li>
+
+            <li>Environment friendly & ozone friendly</li>
+
+            <li>India’s largest efficient oil expeller manufacturer</li>
+
+            <li>Extracted oil same as kolhoo</li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="products-section" id="products">
+
+  <div class="container">
+
+    <!-- HEADING -->
+    <div class="text-center mb-5">
+      <h2 class="products-title">Our Products</h2>
+      <hr class="products-line">
+      <p class="products-subtitle">High Quality Oil Expeller Machines</p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- CARD 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="product-card">
+
+          <div class="img-box">
+            <img src="https://6boltoilexpeller.com/wp-content/uploads/2018/10/Expeller-img1-350x250.jpg">
+          </div>
+
+          <h3>Expeller</h3>
+          <a href="{% url 'Expeller' %}" class="view-btn text-decoration-none d-inline-block">
+           View More
+          </a>
+
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="product-card">
+          <div class="img-box">
+            <img src="https://6boltoilexpeller.com/wp-content/uploads/2018/11/thumbnail_1-ton-2018_07_05-11_06_11-UTC-2-350x250.jpg">
+          </div>
+          <h3>1 Ton Oil Expeller</h3>
+          <a href="{% url 'Ton_Oil_Expeller' %}" class="view-btn text-decoration-none d-inline-block">
+           View More
+          </a>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="product-card">
+          <div class="img-box">
+            <img src="https://6boltoilexpeller.com/wp-content/uploads/2018/10/1-Hp-Oil-Expeller-img-350x250.jpg">
+          </div>
+          <h3>1 H.P.Oil Expeller</h3>
+          <a href="{% url 'HP_oil' %}" class="view-btn text-decoration-none d-inline-block">
+           View More
+          </a>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="product-card">
+          <div class="img-box">
+           <img src="https://6boltoilexpeller.com/wp-content/uploads/2018/10/Mustard-Oil-Expeller-img-350x250.jpg">
+          </div>
+          <h3>Mustard Oil Expeller</h3>
+          <a href="{% url 'mustard_oil' %}" class="view-btn text-decoration-none d-inline-block">
+           View More
+          </a>
+        </div>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="product-card">
+          <div class="img-box">
+            <img src="https://6boltoilexpeller.com/wp-content/uploads/2018/10/4-bolt-img-350x250.jpg">
+          </div>
+          <h3>4 Bolt Oil Expeller</h3>
+          <a href="{% url 'bolt_oil' %}" class="view-btn text-decoration-none d-inline-block">
+           View More
+          </a>
+        </div>
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="product-card">
+          <div class="img-box">
+           <img src="https://6boltoilexpeller.com/wp-content/uploads/2018/10/Infant-Oil-Expeller-img-350x250.jpg"> 
+          </div>
+          <h3>Infant Oil Expeller</h3>
+          <a href="{% url 'infant_oil' %}" class="view-btn text-decoration-none d-inline-block">
+           View More
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- ================= FOOTER LOAD ================= -->
+{% include 'includes/footer.html' %}
+
+
+
+<script>
+function openQuery(){
+  document.getElementById("queryPopup").style.display="flex";
+}
+
+function closeQuery(){
+  document.getElementById("queryPopup").style.display="none";
+  document.getElementById("formMsg").innerText = "";
+}
+
+function submitQuery(){
+  let name = document.querySelector(".query-box input[type='text']").value;
+  let phone = document.querySelector(".query-box input[type='number']").value;
+  let email = document.querySelector(".query-box input[type='email']").value;
+  let message = document.querySelector(".query-box textarea").value;
+
+  let msgBox = document.getElementById("formMsg");
+
+  // validation
+  if(name === "" || phone === "" || email === "" || message === ""){
+    msgBox.style.color = "red";
+    msgBox.innerText = "⚠ Please fill all fields before submitting!";
+    return;
+  }
+
+  // success
+  msgBox.style.color = "green";
+  msgBox.innerText = "✅ Thank you! Your query has been submitted.";
+
+  // clear fields
+  document.querySelector(".query-box").reset?.();
+
+  // auto close after 2 sec
+  setTimeout(()=>{
+    closeQuery();
+  },2000);
+}
+function goProducts(){
+  document.getElementById("products").scrollIntoView({behavior:"smooth"});
+}
+
+function goContact(){
+  window.location.href = "{% url 'contact' %}";
+}
+</script>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
